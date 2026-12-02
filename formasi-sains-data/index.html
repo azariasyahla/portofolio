@@ -25,8 +25,15 @@ nav{justify-content:center}nav button{border-color:#f0d8e7;color:#855b76}nav but
 body{text-align:left}header{text-align:left}header p{margin-left:0;margin-right:0}nav{justify-content:flex-start}label{text-align:left}input,select{text-align:left}.actions{justify-content:space-between}.tablewrap th,.tablewrap td{text-align:center}
 @media(max-width:800px){.actions{align-items:flex-start;flex-direction:column}}
 @media(max-width:480px){.actions{align-items:flex-start;flex-direction:column}}
+
+/* Keep the header aligned with the content and show the full sort label */
+header{padding-left:max(22px,calc((100vw - 1180px)/2 + 20px));padding-right:max(22px,calc((100vw - 1180px)/2 + 20px))}
+.filters{grid-template-columns:2fr 1.1fr 1.2fr 1.3fr 1.35fr}
+#sort{font-size:14px;padding-left:8px;padding-right:8px;min-width:160px}
+@media(max-width:800px){.filters{grid-template-columns:1fr 1fr}#sort{min-width:0}}
+@media(max-width:480px){.filters{grid-template-columns:1fr}}
 </style></head><body>
-<header><div class="eyebrow">UNTUK S-1 SAINS DATA</div><h1>Panduan Formasi CPNS 2026</h1><div class="byline">by Syahla</div><p>Cari daerah dan jabatan yang cocok, lalu bandingkan kebutuhan dan estimasi gajinya. Baris kuning menandai BPS DKI Jakarta dan Surabaya.</p></header>
+<header><div class="eyebrow">ESPECIALLY FOR DATA SCIENCE GRADUATES</div><h1>Panduan Formasi CPNS 2026</h1><div class="byline">by Syahla</div><p>Cari daerah dan jabatan yang cocok, lalu bandingkan kebutuhan dan estimasi gajinya. Baris kuning menandai BPS DKI Jakarta dan Surabaya.</p></header>
 <main><div class="stats"><div class="stat"><span>Daftar pilihan di Pulau Jawa</span><strong id="rowcount">—</strong></div><div class="stat"><span>Instansi yang tercantum</span><strong id="agencycount">—</strong></div><div class="stat"><span>Wilayah sorotan</span><strong>DKI Jakarta · Surabaya</strong></div></div>
 <nav><button class="active" data-view="list">Daftar formasi</button><button data-view="summary">Ringkasan instansi</button><button data-view="schedule">Jadwal seleksi</button></nav>
 <section id="listview"><div class="panel"><h2 class="section-title">Cari formasi</h2><p class="note">Ketik nama kota, kabupaten, jabatan, atau instansi. Gunakan filter untuk mempersempit hasil.</p>
